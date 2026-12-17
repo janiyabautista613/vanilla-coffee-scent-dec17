@@ -1,8 +1,8 @@
 # Velvet Vanilla Espresso — Luxury Vanilla Coffee Room Scent
 
-![make.fun bounty](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557.svg)
-![rank](https://make.fun/badge/janiyabautista613/vanilla-coffee-scent-dec17/rank.svg)
-![reward](https://make.fun/badge/janiyabautista613/vanilla-coffee-scent-dec17/reward.svg)
+[![make.fun](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557.svg)](https://make.fun/bounty/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557)
+[![rank](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/janiyabautista613/vanilla-coffee-scent-dec17/rank.svg)](https://make.fun/bounty/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/leaderboard)
+[![reward](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/janiyabautista613/vanilla-coffee-scent-dec17/reward.svg)](https://make.fun/bounty/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557)
 
 Entry for the make.fun bounty **Luxury Vanilla Coffee Room Scent Recipe**
 (`u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557`).
